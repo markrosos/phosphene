@@ -16,8 +16,8 @@ Phosphene is intended to replace Blizzard's cooldown manager with a cleaner, mor
   - borders
   - alpha/desaturation
   - cooldown text
-  - stack text
-  - charge textfff
+  - stack text testing
+  - charge text testing
   - bar appearance
 - Keep the addon focused and lightweight
 
